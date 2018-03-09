@@ -1,5 +1,6 @@
 ONEC_lp2ReturnV2 Example:
 
+`123`
 `lp1 <- O.LP(x="W:/UPDATE/daily_data/20171226/LP/future/lp.ADJ.CT.maincont1C/Day",prod="a")
 tradedays <- otoolReadTXT("M:/DataCenter3/Common/CommonBak/InTradeDay.txt","",sep="")[,1]
 tradedays <- tradedays[which(tradedays > "2017-01-01" & tradedays < "2017-12-31")]
