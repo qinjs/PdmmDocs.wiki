@@ -8,6 +8,7 @@ tradedays <- tradedays[which(tradedays > "2017-01-01" & tradedays < "2017-12-31"
 Prod <- rep("a",5)
 
 BDateTime <- c("2017-10-16","2017-10-17","2017-10-18","2017-10-19","2017-10-20")
+
 EDateTime <- c("2017-10-17","2017-10-18","2017-10-19","2017-10-20","2017-10-23") 
 
 RetInfo <- data.frame(Prod, BDateTime, EDateTime, stringsAsFactors = F)
